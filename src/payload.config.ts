@@ -126,7 +126,7 @@ export default buildConfig({
       uploadsCollection: 'media',
     }),
     searchPlugin({
-      collections: ['posts', 'pages'],
+      collections: ['posts', 'pages', 'industries'],
       beforeSync: beforeSyncWithSearch,
       searchOverrides: {
         fields: ({defaultFields}) => {
@@ -206,6 +206,9 @@ export default buildConfig({
     routes: {
       logout: '/logout',
     },
+  },
+  graphQL: {
+    disable: true,
   },
   email: resendAdapter({
     defaultFromAddress: 'nick@midlowebdesign.com',

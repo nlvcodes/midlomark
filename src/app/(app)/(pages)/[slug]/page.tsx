@@ -10,9 +10,6 @@ import {Page as PageType} from '@/payload-types'
 import {Redirects} from '../../components/Redirects'
 import {Hero} from "@/app/(app)/components/Hero";
 
-// TODO try building and checking for errors, reading internalLink as undefined. just disable buttons?
-// TODO search plugin, collection slugs to link out to, finish designing search page
-// TODO pagination for blog posts
 // TODO work on auth, review website template to see how Payload CMS does auth
 // TODO test out plugins that people create
 
@@ -23,6 +20,11 @@ export async function generateStaticParams() {
     limit: 1000,
     draft: false,
     overrideAccess: true,
+    where: {
+      slug: {
+        not_in: ['blog', 'industries']
+      }
+    }
   })
 
   const params = pages.docs

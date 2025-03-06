@@ -1428,6 +1428,10 @@ export interface Search {
     | {
         relationTo: 'pages';
         value: string | Page;
+      }
+    | {
+        relationTo: 'industries';
+        value: string | Industry;
       };
   slug?: string | null;
   meta?: {

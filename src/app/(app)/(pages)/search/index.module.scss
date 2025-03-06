@@ -2,4 +2,14 @@
   grid-column: span 3;
   display: flex;
   flex-direction: column;
+  border: 1px solid var(--dark-primary);
+  padding: 1rem;
+  border-radius: .5rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.searchGrid {
+  margin-top: 1rem;
 }

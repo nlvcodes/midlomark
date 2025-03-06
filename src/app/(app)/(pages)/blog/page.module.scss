@@ -18,6 +18,7 @@
     flex-direction: row;
   }
 }
+
 .featuredImage {
   @include small-break {
     flex: 1 0 calc(50% - 1rem);
@@ -30,6 +31,7 @@
     flex: 1 1 calc(25% - 1rem);
   }
 }
+
 .featuredBody {
   padding: 1rem;
   @include small-break {
@@ -52,13 +54,16 @@
 .featuredSummary {
   font-size: 1.05rem;
 }
+
 .featuredInfo {
 
 }
+
 .featuredDate {
-font-size: 1rem;
+  font-size: 1rem;
   color: var(--dark-primary-70);
 }
+
 .featuredAuthor {
 
 }
@@ -67,4 +72,25 @@ font-size: 1rem;
 
 .recentPosts {
   margin: 1rem 0;
+}
+
+// Arrows
+
+.arrowContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.activeArrow svg {
+  stroke: var(--dark-primary);
+}
+
+.inactiveArrow {
+  svg {
+    stroke: var(--dark-primary-70);
+  }
+
+  pointer-events: none;
 }
