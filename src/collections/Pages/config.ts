@@ -24,7 +24,7 @@ import Steps from "@/blocks/Steps/config";
 import StepsWithIcons from "@/blocks/StepsWithIcons/config";
 import Summary from "@/blocks/Summary/config";
 import TableOfContents from "@/blocks/TableOfContents/config";
-import {lexicalEditor} from "@payloadcms/richtext-lexical";
+import {FixedToolbarFeature, lexicalEditor} from "@payloadcms/richtext-lexical";
 import {HighlightFeature} from "@/utilities/features/colorAccent/server";
 import {createCanonical} from "@/collections/Pages/hooks";
 import {FormBlock} from "@/blocks/Form/config";
@@ -68,7 +68,8 @@ const Pages: CollectionConfig = {
               type: 'richText',
               editor: lexicalEditor({
                 features: ({defaultFeatures}) => [...defaultFeatures,
-                  HighlightFeature()
+                  HighlightFeature(),
+                  FixedToolbarFeature(),
                 ]
               }),
             },

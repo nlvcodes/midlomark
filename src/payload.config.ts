@@ -29,7 +29,7 @@ import {GenerateDescription, GenerateImage, GenerateTitle, GenerateURL} from '@p
 import {Industries} from "@/collections/Industries/config";
 import {searchFields} from '@/search/fieldOverrides'
 import {beforeSyncWithSearch} from '@/search/beforeSync'
-import type {Media as MediaProps} from './payload-types'
+import {blurDataUrlsPlugin} from "@oversightstudio/blur-data-urls";
 
 const generateTitle: GenerateTitle<Post | Page> = ({doc}) => {
   return doc?.title ? `${doc.title} | Boilerplate` : 'Boilerplate'
@@ -80,6 +80,18 @@ export default buildConfig({
     Industries
   ],
   plugins: [
+    // authjsPlugin({
+    //   authjsConfig: authConfig
+    // }),
+    blurDataUrlsPlugin({
+      enabled: true,
+      collections: [Media],
+      blurOptions: {
+        blur: 4,
+        width: 32,
+        height: "auto"
+      }
+    }),
     formBuilderPlugin({
       fields: {
         text: true,

@@ -7,7 +7,7 @@ type Props = Media & {className?: string, priority?: boolean}
 
 export async function ImageObject(props: Props) {
 
-  const {filename, height, width, altDescription, className, priority} = props
+  const {filename, height, width, altDescription, className, priority, blurDataUrl} = props
 
   return (
     <>
@@ -19,6 +19,8 @@ export async function ImageObject(props: Props) {
         alt={altDescription || ``}
         className={className}
         priority={priority}
+        placeholder={blurDataUrl ? "blur" : 'empty'}
+        blurDataURL={blurDataUrl ?? undefined}
       />
     </>
   )

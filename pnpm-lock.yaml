@@ -8,36 +8,39 @@ dependencies:
   '@next/third-parties':
     specifier: ^14.2.5
     version: 14.2.5(next@15.1.4)(react@19.0.0)
+  '@oversightstudio/blur-data-urls':
+    specifier: ^1.0.4
+    version: 1.0.4(payload@3.24.0)(sharp@0.32.6)
   '@payloadcms/db-mongodb':
-    specifier: 3.18.0
-    version: 3.18.0(payload@3.18.0)
+    specifier: 3.24.0
+    version: 3.24.0(payload@3.24.0)
   '@payloadcms/email-nodemailer':
-    specifier: 3.18.0
-    version: 3.18.0(payload@3.18.0)
+    specifier: 3.24.0
+    version: 3.24.0(payload@3.24.0)
   '@payloadcms/email-resend':
-    specifier: 3.18.0
-    version: 3.18.0(payload@3.18.0)
+    specifier: 3.24.0
+    version: 3.24.0(payload@3.24.0)
   '@payloadcms/next':
-    specifier: 3.18.0
-    version: 3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
   '@payloadcms/plugin-form-builder':
-    specifier: 3.18.0
-    version: 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
   '@payloadcms/plugin-search':
-    specifier: 3.18.0
-    version: 3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
   '@payloadcms/plugin-seo':
-    specifier: 3.18.0
-    version: 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
   '@payloadcms/richtext-lexical':
-    specifier: 3.18.0
-    version: 3.18.0(@faceless-ui/modal@3.0.0-beta.2)(@faceless-ui/scroll-info@2.0.0-beta.0)(@lexical/headless@0.21.0)(@lexical/html@0.21.0)(@lexical/link@0.21.0)(@lexical/list@0.21.0)(@lexical/mark@0.21.0)(@lexical/react@0.21.0)(@lexical/rich-text@0.21.0)(@lexical/selection@0.21.0)(@lexical/table@0.21.0)(@lexical/utils@0.21.0)(@payloadcms/next@3.18.0)(@types/react@19.0.1)(lexical@0.21.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@faceless-ui/modal@3.0.0-beta.2)(@faceless-ui/scroll-info@2.0.0)(@payloadcms/next@3.24.0)(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)(yjs@13.6.20)
   '@payloadcms/storage-s3':
-    specifier: 3.18.0
-    version: 3.18.0(payload@3.18.0)
+    specifier: 3.24.0
+    version: 3.24.0(payload@3.24.0)
   '@payloadcms/ui':
-    specifier: 3.18.0
-    version: 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+    specifier: 3.24.0
+    version: 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
   '@radix-ui/react-checkbox':
     specifier: ^1.0.4
     version: 1.0.4(@types/react-dom@19.0.1)(@types/react@19.0.1)(react-dom@19.0.0)(react@19.0.0)
@@ -86,15 +89,18 @@ dependencies:
   next:
     specifier: 15.1.4
     version: 15.1.4(react-dom@19.0.0)(react@19.0.0)
+  next-auth:
+    specifier: 5.0.0-beta.25
+    version: 5.0.0-beta.25(next@15.1.4)(nodemailer@6.9.13)(react@19.0.0)
   nodemailer:
     specifier: ^6.9.13
     version: 6.9.13
   payload:
-    specifier: 3.18.0
-    version: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-  payloadcms-lexical-ext:
-    specifier: ^0.5.3
-    version: 0.5.3(@lexical/table@0.21.0)(@payloadcms/richtext-lexical@3.18.0)(escape-html@1.0.3)(react-dom@19.0.0)(react@19.0.0)
+    specifier: 3.24.0
+    version: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
+  payload-authjs:
+    specifier: ^0.7.1
+    version: 0.7.1(@payloadcms/next@3.24.0)(@payloadcms/ui@3.24.0)(next-auth@5.0.0-beta.25)(next@15.1.4)(payload@3.24.0)
   prism-react-renderer:
     specifier: ^2.3.1
     version: 2.3.1(react@19.0.0)
@@ -181,6 +187,30 @@ packages:
       '@jsdevtools/ono': 7.1.3
       '@types/json-schema': 7.0.15
       js-yaml: 4.1.0
+    dev: false
+
+  /@auth/core@0.37.2(nodemailer@6.9.13):
+    resolution: {integrity: sha512-kUvzyvkcd6h1vpeMAojK2y7+PAV5H+0Cc9+ZlKYDFhDY31AlvsB+GW5vNO4qE3Y07KeQgvNO9U0QUx/fN62kBw==}
+    peerDependencies:
+      '@simplewebauthn/browser': ^9.0.1
+      '@simplewebauthn/server': ^9.0.2
+      nodemailer: ^6.8.0
+    peerDependenciesMeta:
+      '@simplewebauthn/browser':
+        optional: true
+      '@simplewebauthn/server':
+        optional: true
+      nodemailer:
+        optional: true
+    dependencies:
+      '@panva/hkdf': 1.2.1
+      '@types/cookie': 0.6.0
+      cookie: 0.7.1
+      jose: 5.9.6
+      nodemailer: 6.9.13
+      oauth4webapi: 3.3.0
+      preact: 10.11.3
+      preact-render-to-string: 5.2.3(preact@10.11.3)
     dev: false
 
   /@aws-crypto/crc32@5.2.0:
@@ -932,6 +962,10 @@ packages:
       to-fast-properties: 2.0.0
     dev: false
 
+  /@date-fns/tz@1.2.0:
+    resolution: {integrity: sha512-LBrd7MiJZ9McsOgxqWX7AaxrDjcFVjWH/tIKJd7pnR7McaslGYOP1QmmiBXdJH/H/yLCT+rcQ7FaPBUxRGUtrg==}
+    dev: false
+
   /@dnd-kit/accessibility@3.1.0(react@19.0.0):
     resolution: {integrity: sha512-ea7IkhKvlJUv9iSHJOnxinBcoOI3ppGnnL+VDJ75O45Nss6HtZd8IdN8touXPDtASfeI2T2LImb8VOZcL47wjQ==}
     peerDependencies:
@@ -1369,21 +1403,21 @@ packages:
       react-transition-group: 4.4.5(react-dom@19.0.0)(react@19.0.0)
     dev: false
 
-  /@faceless-ui/scroll-info@2.0.0-beta.0(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-pUBhQP8vduA7rVndNsjhaCcds1BykA/Q4iV23JWijU6ZFL/M3Fm9P3ypDS+0VVxolqemNhw8S3FXPwZGgjH4Rw==}
+  /@faceless-ui/scroll-info@2.0.0(react-dom@19.0.0)(react@19.0.0):
+    resolution: {integrity: sha512-BkyJ9OQ4bzpKjE3UhI8BhcG36ZgfB4run8TmlaR4oMFUbl59dfyarNfjveyimrxIso9RhFEja/AJ5nQmbcR9hw==}
     peerDependencies:
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc.0
-      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc.0
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     dev: false
 
-  /@faceless-ui/window-info@3.0.0-beta.0(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-Qs8xRA+fl4sU2aFVe9xawxfi5TVZ9VTPuhdQpx9aSv7U5a2F0AXwT61lJfnaJ9Flm8tOcxzq67p8cVZsXNCVeQ==}
+  /@faceless-ui/window-info@3.0.1(react-dom@19.0.0)(react@19.0.0):
+    resolution: {integrity: sha512-uPjdJYE/j7hqVNelE9CRUNOeXuXDdPxR4DMe+oz3xwyZi2Y4CxsfpfdPTqqwmNAZa1P33O+ZiCyIkBEeNed0kw==}
     peerDependencies:
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc.0
-      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc.0
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -1876,23 +1910,20 @@ packages:
       yjs: 13.6.20
     dev: false
 
-  /@monaco-editor/loader@1.4.0(monaco-editor@0.52.0):
-    resolution: {integrity: sha512-00ioBig0x642hytVspPl7DbQyaSWRaolYie/UFNjoTdvoKPzo6xrXLhTk9ixgIKcLH5b5vDOjVNiGyY+uDCUlg==}
-    peerDependencies:
-      monaco-editor: '>= 0.21.0 < 1'
+  /@monaco-editor/loader@1.5.0:
+    resolution: {integrity: sha512-hKoGSM+7aAc7eRTRjpqAZucPmoNOC4UUbknb/VNoTkEIkCPhqV8LfbsgM1webRM7S/z21eHEx9Fkwx8Z/C/+Xw==}
     dependencies:
-      monaco-editor: 0.52.0
       state-local: 1.0.7
     dev: false
 
-  /@monaco-editor/react@4.6.0(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-RFkU9/i7cN2bsq/iTkurMWOEErmYcY6JiQI3Jn+WeR/FGISH8JbHERjpS9oRuSOPvDMJI0Z8nJeKkbOs9sBYQw==}
+  /@monaco-editor/react@4.7.0(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0):
+    resolution: {integrity: sha512-cyzXQCtO47ydzxpQtCGSQGOC8Gk3ZUeBXFAxD+CWXYFo5OqZyZUonFl0DwUlTyAfRHntBfw2p3w4s9R6oe1eCA==}
     peerDependencies:
       monaco-editor: '>= 0.25.0 < 1'
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0
-      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
-      '@monaco-editor/loader': 1.4.0(monaco-editor@0.52.0)
+      '@monaco-editor/loader': 1.5.0
       monaco-editor: 0.52.0
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -2028,15 +2059,29 @@ packages:
     engines: {node: '>=12.4.0'}
     dev: true
 
-  /@payloadcms/db-mongodb@3.18.0(payload@3.18.0):
-    resolution: {integrity: sha512-bRoCt89soddE8oTxtV8tXo9WsgEVQ1rOYaSqSTQj5/rzqkNtB5Eab6dlHcpI4ruJW2CbPlyspbqeV3as9HLPBA==}
+  /@oversightstudio/blur-data-urls@1.0.4(payload@3.24.0)(sharp@0.32.6):
+    resolution: {integrity: sha512-9FMZlJVfVOVIBfXkyqWcDSvhvQlb9cvV47fMrCbwatj7+kfbcFmocXypnpN7yHiKVXsUGHEN6P0L+6kj/YNuFg==}
     peerDependencies:
-      payload: 3.18.0
+      payload: ^3.15.0
+      sharp: ^0.32.6
+    dependencies:
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
+      sharp: 0.32.6
+    dev: false
+
+  /@panva/hkdf@1.2.1:
+    resolution: {integrity: sha512-6oclG6Y3PiDFcoyk8srjLfVKyMfVCKJ27JwNPViuXziFpmdz+MZnZN/aKY0JGXgYuO/VghU0jcOAZgWXZ1Dmrw==}
+    dev: false
+
+  /@payloadcms/db-mongodb@3.24.0(payload@3.24.0):
+    resolution: {integrity: sha512-mx6rpZkp+oRpzBqP57T7ywYB9SUF/wvj1GDmsResa5UXBuW8t8w13RTh19GJpAJJ2VPWkzSG7sMw/9aXFfY9sA==}
+    peerDependencies:
+      payload: 3.24.0
     dependencies:
       mongoose: 8.9.5
       mongoose-aggregate-paginate-v2: 1.1.2
       mongoose-paginate-v2: 1.8.5
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       prompts: 2.4.2
       uuid: 10.0.0
     transitivePeerDependencies:
@@ -2050,23 +2095,23 @@ packages:
       - supports-color
     dev: false
 
-  /@payloadcms/email-nodemailer@3.18.0(payload@3.18.0):
-    resolution: {integrity: sha512-8xv0GxmBWHLGWWfDssCnoo8Jcjdk0H5UpRZOgJWYRWo760DAGQL/cwQZXPMCYtDk6QkyXy4NzoTv94RVK5Yp9g==}
+  /@payloadcms/email-nodemailer@3.24.0(payload@3.24.0):
+    resolution: {integrity: sha512-1WmmdyDHop+wZX5RSu3Wfcupd40Kpq+hN4VOL+KpkF9hxMnxlPYCHE5G54KMRlr6jVeLAAjgEtKdcJkLJ0b+ZA==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
       nodemailer: 6.9.16
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
     dev: false
 
-  /@payloadcms/email-resend@3.18.0(payload@3.18.0):
-    resolution: {integrity: sha512-AzfK6/2NttdqIbIml7W2Ctj5TCrMkoRsHBLoyJTPgGO6hJXaNpUq0FYwV8qOQLHTBoQ88k/DF9Fh3RTqzKApXQ==}
+  /@payloadcms/email-resend@3.24.0(payload@3.24.0):
+    resolution: {integrity: sha512-8j7nTHy4hLR4o0SKtx4pl1XHvXNHOGn0giXv6lulAn0twjut16i6+qWSqTsSIriqm3mEdmzFiSG0cwawUw0i1g==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
     dev: false
 
   /@payloadcms/eslint-config@1.1.1(typescript@5.7.2):
@@ -2100,16 +2145,16 @@ packages:
       - vue-eslint-parser
     dev: true
 
-  /@payloadcms/graphql@3.18.0(graphql@16.9.0)(payload@3.18.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-ktWKKEU/B7PDHUNAIt1rn4MUrVOIEWkWbvjAZONFCA6FMnD319QxISXE2UIjEPyiaRls8+7E4w3u8e6mHaIq2w==}
+  /@payloadcms/graphql@3.24.0(graphql@16.9.0)(payload@3.24.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-5/RDr69giaAVWhx2Xo5SzM90toh4clSqwoQv/+KtsYS1rSA3F1gl0C5zuMuy+SPg6ecaE8O2id/POC8W5tyfrw==}
     hasBin: true
     peerDependencies:
       graphql: ^16.8.1
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
       graphql: 16.9.0
       graphql-scalars: 1.22.2(graphql@16.9.0)
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       pluralize: 8.0.0
       ts-essentials: 10.0.3(typescript@5.7.2)
       tsx: 4.19.2
@@ -2117,19 +2162,20 @@ packages:
       - typescript
     dev: false
 
-  /@payloadcms/next@3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-WQMm9ebywWgdZ83S5jrcJB50Iae512jKGLZyBzPpqbpEkP0W2iwg0S7QXKixwhVc+Af9fndbOF9y+6d0xTYm9Q==}
+  /@payloadcms/next@3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-JF7ImDSaJh7HzbKbkBLvZpB7Zn+r6Lp5pdUTv2c4iEXAk3sO5UXchAven/D9QXYHe+2MHhw/9jOCNXtNBWKxrw==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
       graphql: ^16.8.1
       next: ^15.0.0
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
       '@dnd-kit/core': 6.0.8(react-dom@19.0.0)(react@19.0.0)
-      '@payloadcms/graphql': 3.18.0(graphql@16.9.0)(payload@3.18.0)(typescript@5.7.2)
-      '@payloadcms/translations': 3.18.0
-      '@payloadcms/ui': 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/graphql': 3.24.0(graphql@16.9.0)(payload@3.24.0)(typescript@5.7.2)
+      '@payloadcms/translations': 3.24.0
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
       busboy: 1.6.0
+      dequal: 2.0.3
       file-type: 19.3.0
       graphql: 16.9.0
       graphql-http: 1.22.1(graphql@16.9.0)
@@ -2137,11 +2183,10 @@ packages:
       http-status: 2.1.0
       next: 15.1.4(react-dom@19.0.0)(react@19.0.0)
       path-to-regexp: 6.3.0
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       qs-esm: 7.0.2
-      react-diff-viewer-continued: 3.2.6(react-dom@19.0.0)(react@19.0.0)
+      react-diff-viewer-continued: 4.0.4(@types/react@19.0.1)(react-dom@19.0.0)(react@19.0.0)
       sass: 1.77.4
-      sonner: 1.7.4(react-dom@19.0.0)(react@19.0.0)
       uuid: 10.0.0
     transitivePeerDependencies:
       - '@types/react'
@@ -2152,26 +2197,26 @@ packages:
       - typescript
     dev: false
 
-  /@payloadcms/plugin-cloud-storage@3.18.0(payload@3.18.0):
-    resolution: {integrity: sha512-s61FSBar/mNIh2ejnP0TjTQzAC59uZI5hTtxiGG1fOsF4hJP1zjtastko1U3NTyqR8BuIUeHAPlPU2cWI/wpSg==}
+  /@payloadcms/plugin-cloud-storage@3.24.0(payload@3.24.0):
+    resolution: {integrity: sha512-UtzBeW1yO8nfWOZKRF7aVt/Z30TsqAtBs8TtTDjYNqlcmWqctQ6D/tvIO6Vz+sKoZnHRaTCBaXgBCxxmtd308g==}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
       find-node-modules: 2.1.3
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       range-parser: 1.2.1
     dev: false
 
-  /@payloadcms/plugin-form-builder@3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-bj84DodUvPlMxOiZFZBvOTsQfXuJgIY4emLVNQCU2vhklH9lO4SLesebariY9fXxnKstGQc0VAOLLBa+EmsvzA==}
+  /@payloadcms/plugin-form-builder@3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-cXQhR3KdipW0HlheKynVNoS7NvH/1iplcnsGyVvaq7wtkf5PDGm7W8qszDvj0anCIHPZdW6J0REzvJnfFF8wAg==}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
       react: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
       react-dom: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
     dependencies:
-      '@payloadcms/ui': 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
       escape-html: 1.0.3
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     transitivePeerDependencies:
@@ -2182,16 +2227,16 @@ packages:
       - typescript
     dev: false
 
-  /@payloadcms/plugin-search@3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-9WRwNxUuA7coLIX/j+lmloopDR7I3KGu5XvidwXJeSRjKkmIls9RuzqJoPVUSj2tX8YTlG5fmgVxKCFQXvBFUw==}
+  /@payloadcms/plugin-search@3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-2BfPhUugpvD/c19Qlkt7cVR55E2f1uEUUbM9CguiaAxb9267VQsIn4DN7CJz+V0LnctWZR6ZyGvudRyZ7gxorw==}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
       react: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
       react-dom: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
     dependencies:
-      '@payloadcms/next': 3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-      '@payloadcms/ui': 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/next': 3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     transitivePeerDependencies:
@@ -2203,16 +2248,16 @@ packages:
       - typescript
     dev: false
 
-  /@payloadcms/plugin-seo@3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-l8RLBfnkpmKGRM1ktQ6WqL5zOcPxd5Cie47ThaHwuWee6j0+zC7tjgikU2wX5b6gamvDdRh35MvuWBWO5/4v6w==}
+  /@payloadcms/plugin-seo@3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-tDjpB8XoYw14AGoHO1yfRvUpJIH1GoHgiojx0GuVeqFTgmZ/aqw6yZJJsXUAIGpI/KryH/cP80qmb8iPe1Uz8w==}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
       react: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
       react-dom: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
     dependencies:
-      '@payloadcms/translations': 3.18.0
-      '@payloadcms/ui': 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/translations': 3.24.0
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     transitivePeerDependencies:
@@ -2223,30 +2268,19 @@ packages:
       - typescript
     dev: false
 
-  /@payloadcms/richtext-lexical@3.18.0(@faceless-ui/modal@3.0.0-beta.2)(@faceless-ui/scroll-info@2.0.0-beta.0)(@lexical/headless@0.21.0)(@lexical/html@0.21.0)(@lexical/link@0.21.0)(@lexical/list@0.21.0)(@lexical/mark@0.21.0)(@lexical/react@0.21.0)(@lexical/rich-text@0.21.0)(@lexical/selection@0.21.0)(@lexical/table@0.21.0)(@lexical/utils@0.21.0)(@payloadcms/next@3.18.0)(@types/react@19.0.1)(lexical@0.21.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-3BNPlTF4wTSfhZ7aGQyGMNc1bfpTwl1Zwt4ONl8AYrHk0Zs+hQvZkLLAhrrX076t0r7niYYVp7dihYalXmzcaQ==}
+  /@payloadcms/richtext-lexical@3.24.0(@faceless-ui/modal@3.0.0-beta.2)(@faceless-ui/scroll-info@2.0.0)(@payloadcms/next@3.24.0)(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)(yjs@13.6.20):
+    resolution: {integrity: sha512-JT2RZvgXnH+gvYFIll/WFkZ+iM4Ppmi5PKlJWTePnJePas1uPJYFw3GzE1nuJrcB7VEAEVNV8B45qb6gl9mP2g==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
       '@faceless-ui/modal': 3.0.0-beta.2
-      '@faceless-ui/scroll-info': 2.0.0-beta.0
-      '@lexical/headless': 0.21.0
-      '@lexical/html': 0.21.0
-      '@lexical/link': 0.21.0
-      '@lexical/list': 0.21.0
-      '@lexical/mark': 0.21.0
-      '@lexical/react': 0.21.0
-      '@lexical/rich-text': 0.21.0
-      '@lexical/selection': 0.21.0
-      '@lexical/table': 0.21.0
-      '@lexical/utils': 0.21.0
-      '@payloadcms/next': 3.18.0
-      lexical: 0.21.0
-      payload: 3.18.0
+      '@faceless-ui/scroll-info': 2.0.0
+      '@payloadcms/next': 3.24.0
+      payload: 3.24.0
       react: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
       react-dom: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
     dependencies:
       '@faceless-ui/modal': 3.0.0-beta.2(react-dom@19.0.0)(react@19.0.0)
-      '@faceless-ui/scroll-info': 2.0.0-beta.0(react-dom@19.0.0)(react@19.0.0)
+      '@faceless-ui/scroll-info': 2.0.0(react-dom@19.0.0)(react@19.0.0)
       '@lexical/headless': 0.21.0
       '@lexical/html': 0.21.0
       '@lexical/link': 0.21.0
@@ -2257,9 +2291,9 @@ packages:
       '@lexical/selection': 0.21.0
       '@lexical/table': 0.21.0
       '@lexical/utils': 0.21.0
-      '@payloadcms/next': 3.18.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-      '@payloadcms/translations': 3.18.0
-      '@payloadcms/ui': 3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/next': 3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/translations': 3.24.0
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
       '@types/uuid': 10.0.0
       acorn: 8.12.1
       bson-objectid: 2.0.4
@@ -2270,7 +2304,7 @@ packages:
       mdast-util-from-markdown: 2.0.2
       mdast-util-mdx-jsx: 3.1.3
       micromark-extension-mdx-jsx: 3.0.1
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
       react-error-boundary: 4.1.2(react@19.0.0)
@@ -2282,52 +2316,53 @@ packages:
       - next
       - supports-color
       - typescript
+      - yjs
     dev: false
 
-  /@payloadcms/storage-s3@3.18.0(payload@3.18.0):
-    resolution: {integrity: sha512-hVrDGcabLlipYUMpObj7h++62qPj0Z0yuRZZsf/+OPKX3Te1YDOFoGhDwYWiQ8hSr0wXP5KNDccMrYYWQ4EGYw==}
+  /@payloadcms/storage-s3@3.24.0(payload@3.24.0):
+    resolution: {integrity: sha512-7sYdJpzbQKcoejYclqSXuntVPO4i0NTz/tc8qD/pl5Y18/A80MjsAC/gm/KqEEMjrZh47EQhFY1TZOCxyDfYCw==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
-      payload: 3.18.0
+      payload: 3.24.0
     dependencies:
       '@aws-sdk/client-s3': 3.676.0
       '@aws-sdk/lib-storage': 3.676.0(@aws-sdk/client-s3@3.676.0)
-      '@payloadcms/plugin-cloud-storage': 3.18.0(payload@3.18.0)
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/plugin-cloud-storage': 3.24.0(payload@3.24.0)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
     transitivePeerDependencies:
       - aws-crt
     dev: false
 
-  /@payloadcms/translations@3.18.0:
-    resolution: {integrity: sha512-ZPX3Gf5TSK+nNCtFYTMkQgt8zATSU8fflqzjSc7v64BBpNZoEug0OUtQqwDw4MjDQZZFJ7YuKT3lalDlZFUNxQ==}
+  /@payloadcms/translations@3.24.0:
+    resolution: {integrity: sha512-IsexOErEyF2pzyudW8y/glLdv3njNlS/hO1ADMsULZEiZiaRkVK+96Co6CIOHWDLKggJ6elRA5NKvDRL2cLboQ==}
     dependencies:
       date-fns: 4.1.0
     dev: false
 
-  /@payloadcms/ui@3.18.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-EXX72Q15kzIeCp8itSOu4NgFbVL039l3fDaKO9whPovRPjbgQz197P6WAolTzWCykESiO4eIuJwJIsmkfnqw8w==}
+  /@payloadcms/ui@3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-NcmYLzPsJPL2Hz4TSMgaRCmo19vGP7Q1qrgk/rX19vNERLvxEUCkIgtfBaGLvR4vKY8azfbKjyBRsFtr29Bc6w==}
     engines: {node: ^18.20.2 || >=20.9.0}
     peerDependencies:
       next: ^15.0.0
-      payload: 3.18.0
+      payload: 3.24.0
       react: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
       react-dom: ^19.0.0 || ^19.0.0-rc-65a56d0e-20241020
     dependencies:
+      '@date-fns/tz': 1.2.0
       '@dnd-kit/core': 6.0.8(react-dom@19.0.0)(react@19.0.0)
       '@dnd-kit/sortable': 7.0.2(@dnd-kit/core@6.0.8)(react@19.0.0)
       '@faceless-ui/modal': 3.0.0-beta.2(react-dom@19.0.0)(react@19.0.0)
-      '@faceless-ui/scroll-info': 2.0.0-beta.0(react-dom@19.0.0)(react@19.0.0)
-      '@faceless-ui/window-info': 3.0.0-beta.0(react-dom@19.0.0)(react@19.0.0)
-      '@monaco-editor/react': 4.6.0(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)
-      '@payloadcms/translations': 3.18.0
-      body-scroll-lock: 4.0.0-beta.0
+      '@faceless-ui/scroll-info': 2.0.0(react-dom@19.0.0)(react@19.0.0)
+      '@faceless-ui/window-info': 3.0.1(react-dom@19.0.0)(react@19.0.0)
+      '@monaco-editor/react': 4.7.0(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)
+      '@payloadcms/translations': 3.24.0
       bson-objectid: 2.0.4
       date-fns: 4.1.0
       dequal: 2.0.3
       md5: 2.3.0
       next: 15.1.4(react-dom@19.0.0)(react@19.0.0)
       object-to-formdata: 4.5.1
-      payload: 3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
       qs-esm: 7.0.2
       react: 19.0.0
       react-datepicker: 7.6.0(react-dom@19.0.0)(react@19.0.0)
@@ -3412,6 +3447,10 @@ packages:
       '@types/node': 22.5.4
     dev: false
 
+  /@types/cookie@0.6.0:
+    resolution: {integrity: sha512-4Kh9a6B2bQciAhf7FSuMRRkUWecJgJu9nPnx3yzpsfXX/c50REIqpHY4C82bXP90qrLtXtkDxTZosYO3UpOwlA==}
+    dev: false
+
   /@types/debug@4.1.12:
     resolution: {integrity: sha512-vIChWdVG3LG1SMxEvI/AK+FWJthlrqlTu7fbrlywTkkaONwk/UAGaULXRlf8vkzFBLVm0zkMdCquhL5aOjhXPQ==}
     dependencies:
@@ -4485,6 +4524,11 @@ packages:
 
   /convert-source-map@1.9.0:
     resolution: {integrity: sha512-ASFBup0Mz1uyiIjANan1jzLQami9z1PoYSZCiiYW2FczPbenXc45FZdBZLzOT+r6+iciuEModtmCti+hjaAk0A==}
+    dev: false
+
+  /cookie@0.7.1:
+    resolution: {integrity: sha512-6DnInpx7SJ2AK3+CTUE/ZM0vWTUboZCegxhC2xiIydHR9jNuTAASBrfEpHhiGOZw/nX51bHt6YQl8jsGo4y/0w==}
+    engines: {node: '>= 0.6'}
     dev: false
 
   /copyfiles@2.4.1:
@@ -6609,14 +6653,6 @@ packages:
       react: 19.0.0
     dev: false
 
-  /lucide-react@0.469.0(react@19.0.0):
-    resolution: {integrity: sha512-28vvUnnKQ/dBwiCQtwJw7QauYnE7yd2Cyp4tTTJpvglX4EMpbflcdBgrgToX2j71B3YvugK/NH3BGUk+E/p/Fw==}
-    peerDependencies:
-      react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    dependencies:
-      react: 19.0.0
-    dev: false
-
   /md5@2.3.0:
     resolution: {integrity: sha512-T1GITYmFaKuO91vxyoQMFETst+O71VUPEU3ze5GNzDm0OWdP8v1ziTaAEPUr/3kLsY3Sftgz242A1SetQiDL7g==}
     dependencies:
@@ -7105,6 +7141,28 @@ packages:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
     dev: true
 
+  /next-auth@5.0.0-beta.25(next@15.1.4)(nodemailer@6.9.13)(react@19.0.0):
+    resolution: {integrity: sha512-2dJJw1sHQl2qxCrRk+KTQbeH+izFbGFPuJj5eGgBZFYyiYYtvlrBeUw1E/OJJxTRjuxbSYGnCTkUIRsIIW0bog==}
+    peerDependencies:
+      '@simplewebauthn/browser': ^9.0.1
+      '@simplewebauthn/server': ^9.0.2
+      next: ^14.0.0-0 || ^15.0.0-0
+      nodemailer: ^6.6.5
+      react: ^18.2.0 || ^19.0.0-0
+    peerDependenciesMeta:
+      '@simplewebauthn/browser':
+        optional: true
+      '@simplewebauthn/server':
+        optional: true
+      nodemailer:
+        optional: true
+    dependencies:
+      '@auth/core': 0.37.2(nodemailer@6.9.13)
+      next: 15.1.4(react-dom@19.0.0)(react@19.0.0)
+      nodemailer: 6.9.13
+      react: 19.0.0
+    dev: false
+
   /next@15.1.4(react-dom@19.0.0)(react@19.0.0):
     resolution: {integrity: sha512-mTaq9dwaSuwwOrcu3ebjDYObekkxRnXpuVL21zotM8qE2W0HBOdVIdg2Li9QjMEZrj73LN96LcWcz62V19FjAg==}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
@@ -7190,6 +7248,10 @@ packages:
     resolution: {integrity: sha512-bdok/XvKII3nUpklnV6P2hxtMNrCboOjAcyBuQnWEhO665FwrSNRxU+AqpsyvO6LgGYPspN+lu5CLtw4jPRKNA==}
     engines: {node: '>=0.10.0'}
     dev: true
+
+  /oauth4webapi@3.3.0:
+    resolution: {integrity: sha512-ZlozhPlFfobzh3hB72gnBFLjXpugl/dljz1fJSRdqaV2r3D5dmi5lg2QWI0LmUYuazmE+b5exsloEv6toUtw9g==}
+    dev: false
 
   /object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
@@ -7377,16 +7439,31 @@ packages:
     resolution: {integrity: sha512-gDKb8aZMDeD/tZWs9P6+q0J9Mwkdl6xMV8TjnGP3qJVJ06bdMgkbBlLU8IdfOsIsFz2BW1rNVT3XuNEl8zPAvw==}
     engines: {node: '>=8'}
 
-  /payload@3.18.0(graphql@16.9.0)(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2):
-    resolution: {integrity: sha512-Wwa/DQ6IoQ7DGgQb6/IRkm85kGXX/DYKABaPLlDYRkY44UaHndt2pzUfiSBR9J9QSWsLOk5jBGdDSP4nPT3E5w==}
+  /payload-authjs@0.7.1(@payloadcms/next@3.24.0)(@payloadcms/ui@3.24.0)(next-auth@5.0.0-beta.25)(next@15.1.4)(payload@3.24.0):
+    resolution: {integrity: sha512-xpGheIuWjOjrOTkVhsXdFIUuXsjUzqb7dkseESvyAcbtnHCjK1oIxtJSJfHTDkb6FVlkthPEkxBK8luj8VcLBg==}
+    peerDependencies:
+      '@payloadcms/next': ^3.1.1
+      '@payloadcms/ui': ^3.1.1
+      next: ^15.0.0
+      next-auth: ^5.0.0-beta.25
+      payload: ^3.1.1
+    dependencies:
+      '@payloadcms/next': 3.24.0(@types/react@19.0.1)(graphql@16.9.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      '@payloadcms/ui': 3.24.0(@types/react@19.0.1)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.24.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
+      next: 15.1.4(react-dom@19.0.0)(react@19.0.0)
+      next-auth: 5.0.0-beta.25(next@15.1.4)(nodemailer@6.9.13)(react@19.0.0)
+      payload: 3.24.0(graphql@16.9.0)(typescript@5.7.2)
+    dev: false
+
+  /payload@3.24.0(graphql@16.9.0)(typescript@5.7.2):
+    resolution: {integrity: sha512-kqB+EHmKt+HRH8nTnfxPjQK15QSbtDrPwfaJ2ccF1x8w/JggpuKClB8omUi4PA8pVeh+glBGpJmWUe5cX8hoqw==}
     engines: {node: ^18.20.2 || >=20.9.0}
     hasBin: true
     peerDependencies:
       graphql: ^16.8.1
     dependencies:
-      '@monaco-editor/react': 4.6.0(monaco-editor@0.52.0)(react-dom@19.0.0)(react@19.0.0)
       '@next/env': 15.1.6
-      '@payloadcms/translations': 3.18.0
+      '@payloadcms/translations': 3.24.0
       '@types/busboy': 1.5.4
       ajv: 8.17.1
       bson-objectid: 2.0.4
@@ -7417,28 +7494,8 @@ packages:
       ws: 8.18.0
     transitivePeerDependencies:
       - bufferutil
-      - monaco-editor
-      - react
-      - react-dom
       - typescript
       - utf-8-validate
-    dev: false
-
-  /payloadcms-lexical-ext@0.5.3(@lexical/table@0.21.0)(@payloadcms/richtext-lexical@3.18.0)(escape-html@1.0.3)(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-3RlS/9k80go9e337E1JJdto4ukTEwk/9becVctMNX8XzJGSWosfdW40fZGTAdidEUOBONr8pbavqP2CvrH8LYA==}
-    peerDependencies:
-      '@lexical/table': ^0.21.0
-      '@payloadcms/richtext-lexical': ^3.0.0
-      escape-html: ^1.0.3
-    dependencies:
-      '@lexical/table': 0.21.0
-      '@payloadcms/richtext-lexical': 3.18.0(@faceless-ui/modal@3.0.0-beta.2)(@faceless-ui/scroll-info@2.0.0-beta.0)(@lexical/headless@0.21.0)(@lexical/html@0.21.0)(@lexical/link@0.21.0)(@lexical/list@0.21.0)(@lexical/mark@0.21.0)(@lexical/react@0.21.0)(@lexical/rich-text@0.21.0)(@lexical/selection@0.21.0)(@lexical/table@0.21.0)(@lexical/utils@0.21.0)(@payloadcms/next@3.18.0)(@types/react@19.0.1)(lexical@0.21.0)(monaco-editor@0.52.0)(next@15.1.4)(payload@3.18.0)(react-dom@19.0.0)(react@19.0.0)(typescript@5.7.2)
-      escape-html: 1.0.3
-      lucide-react: 0.469.0(react@19.0.0)
-      react-colorful: 5.6.1(react-dom@19.0.0)(react@19.0.0)
-    transitivePeerDependencies:
-      - react
-      - react-dom
     dev: false
 
   /peek-readable@5.3.1:
@@ -7603,6 +7660,19 @@ packages:
       source-map-js: 1.2.1
     dev: true
 
+  /preact-render-to-string@5.2.3(preact@10.11.3):
+    resolution: {integrity: sha512-aPDxUn5o3GhWdtJtW0svRC2SS/l8D9MAgo2+AWml+BhDImb27ALf04Q2d+AHqUUOc6RdSXFIBVa2gxzgMKgtZA==}
+    peerDependencies:
+      preact: '>=10'
+    dependencies:
+      preact: 10.11.3
+      pretty-format: 3.8.0
+    dev: false
+
+  /preact@10.11.3:
+    resolution: {integrity: sha512-eY93IVpod/zG3uMF22Unl8h9KkrcKIRs2EGar8hwLZZDU1lkjph303V9HZBwufh2s736U6VXuhD109LYqPoffg==}
+    dev: false
+
   /prebuild-install@7.1.2:
     resolution: {integrity: sha512-UnNke3IQb6sgarcZIDU3gbMeTp/9SSU1DAIkil7PrqG1vZlBtY5msYccSKSHDqa3hNg436IXK+SNImReuA1wEQ==}
     engines: {node: '>=10'}
@@ -7631,6 +7701,10 @@ packages:
     resolution: {integrity: sha512-i2tDNA0O5IrMO757lfrdQZCc2jPNDVntV0m/+4whiDfWaTKfMNgR7Qz0NAeGz/nRqF4m5/6CLzbP4/liHt12Ew==}
     engines: {node: '>=14'}
     hasBin: true
+
+  /pretty-format@3.8.0:
+    resolution: {integrity: sha512-WuxUnVtlWL1OfZFQFuqvnvs6MiAGk9UNsBostyBOB0Is9wb5uRESevA6rnl/rkksXaGX3GzZhPup5d6Vp1nFew==}
+    dev: false
 
   /prism-react-renderer@2.3.1(react@19.0.0):
     resolution: {integrity: sha512-Rdf+HzBLR7KYjzpJ1rSoxT9ioO85nZngQEoFIhL07XhtJHlCU3SOz0GJ6+qvMyQe0Se+BV3qpe6Yd/NmQF5Juw==}
@@ -7719,16 +7793,6 @@ packages:
       strip-json-comments: 2.0.1
     dev: false
 
-  /react-colorful@5.6.1(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-1exovf0uGTGyq5mXQT0zgQ80uvj2PCwvF8zY1RN9/vbJVSjSo3fsB/4L3ObbF7u70NduSiK4xu4Y6q1MHoUGEw==}
-    peerDependencies:
-      react: '>=16.8.0'
-      react-dom: '>=16.8.0'
-    dependencies:
-      react: 19.0.0
-      react-dom: 19.0.0(react@19.0.0)
-    dev: false
-
   /react-datepicker@7.6.0(react-dom@19.0.0)(react@19.0.0):
     resolution: {integrity: sha512-9cQH6Z/qa4LrGhzdc3XoHbhrxNcMi9MKjZmYgF/1MNNaJwvdSjv3Xd+jjvrEEbKEf71ZgCA3n7fQbdwd70qCRw==}
     peerDependencies:
@@ -7742,21 +7806,22 @@ packages:
       react-dom: 19.0.0(react@19.0.0)
     dev: false
 
-  /react-diff-viewer-continued@3.2.6(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-GrzyqQnjIMoej+jMjWvtVSsQqhXgzEGqpXlJ2dAGfOk7Q26qcm8Gu6xtI430PBUyZsERe8BJSQf+7VZZo8IBNQ==}
-    engines: {node: '>= 8'}
+  /react-diff-viewer-continued@4.0.4(@types/react@19.0.1)(react-dom@19.0.0)(react@19.0.0):
+    resolution: {integrity: sha512-AQ+LST2L9+sjr0h/nkeZyoUzUcajen3qPkymSuFm8KhObK1aincaZFg/auIwOGc0fAGhY4TgDBq0qFH+9WhLsA==}
+    engines: {node: '>= 16'}
     peerDependencies:
-      react: ^15.3.0 || ^16.0.0 || ^17.0.0 || ^18.0.0
-      react-dom: ^15.3.0 || ^16.0.0 || ^17.0.0 || ^18.0.0
+      react: ^15.3.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^15.3.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
       '@emotion/css': 11.13.5
+      '@emotion/react': 11.14.0(@types/react@19.0.1)(react@19.0.0)
       classnames: 2.5.1
       diff: 5.2.0
       memoize-one: 6.0.0
-      prop-types: 15.8.1
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     transitivePeerDependencies:
+      - '@types/react'
       - supports-color
     dev: false
 
