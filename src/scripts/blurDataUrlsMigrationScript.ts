@@ -71,7 +71,7 @@ async function migrateBlurDataUrls() {
 
     for (const mediaItem of docs) {
       payload.logger.info(`Processing media item: ${mediaItem.id}`)
-      const response = await fetch(`${process.env.PAYLOAD_PUBLIC_SERVER_URL}/${mediaItem.url}`)
+      const response = await fetch(`${process.env.NEXT_PUBLIC_SITE_URL}/${mediaItem.url}`)
 
       if (response.status !== 200) {
         payload.logger.error(`Error fetching ${mediaItem.url}: ${response.statusText}`)

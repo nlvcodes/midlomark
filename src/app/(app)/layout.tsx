@@ -4,12 +4,12 @@ import {Footer} from './components/Footer'
 import {GoogleTagManager} from '@next/third-parties/google'
 import StickyBannerContainer from './components/Nav/StickyBanner'
 import React from 'react'
-import {GlobalSetting} from "@/payload-types";
+import {GlobalSetting, Media} from "@/payload-types";
 import {getCachedGlobal} from "@/app/(app)/utils/getGlobals";
-import Script from "next/script";
 import {addLogo} from "@/app/(app)/components/Schema";
 import {Schema} from "@/app/(app)/components/Schema/Container";
 import {getServerSideURL} from "@/utilities/getURL";
+import {getImageUrl} from "@/utilities/getImageUrl";
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
 
@@ -25,9 +25,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <title></title>
         <link
           rel="icon"
-          href={`${process.env.CLOUDFLARE_BUCKET}/${
-            typeof globals.logos?.squareLogo !== 'string' && globals.logos?.squareLogo?.filename
-          }?`}
+          href={`${getImageUrl(typeof globals.logos?.squareLogo !== 'string' ? globals.logos?.squareLogo : null)}?`}
           sizes="16x16 32x32 48x48"
           type="image/png"
           media="(prefers-color-scheme: light)"
@@ -35,10 +33,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {globals.logos?.darkModeSquare && (
           <link
             rel="icon"
-            href={`${process.env.CLOUDFLARE_BUCKET}/${
-              typeof globals.logos?.darkModeSquare !== 'string' &&
-              globals.logos?.darkModeSquare?.filename
-            }?`}
+            href={`${getImageUrl(typeof globals.logos?.darkModeSquare !== 'string' ? globals.logos?.darkModeSquare : null)}?`}
             sizes="16x16 32x32 48x48"
             type="image/png"
             media="(prefers-color-scheme: dark)"

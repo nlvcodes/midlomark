@@ -4,7 +4,7 @@ export function Address({address, className}: { address: AddressType, className?
     return <address className={`${classes.address} ${className}`}>
         <p>{address.locationName}</p>
         <p>{address.streetAddress}</p>
-        {address.optionalAdditionalStreetAddress && <p>optionalAdditionalStreetAddress</p>}
+        {address.optionalAdditionalStreetAddress && <p>{address.optionalAdditionalStreetAddress}</p>}
         <p>
             {address.city}, {address.state} {address.zip}
         </p>

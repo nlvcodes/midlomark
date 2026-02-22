@@ -15,7 +15,7 @@ const Media: CollectionConfig = {
       format: 'webp',
     },
     mimeTypes: ['image/png', 'image/jpg', 'image/jpeg', 'image/gif', 'image/webp', 'image/svg+xml'],
-    adminThumbnail: ({ doc }) => `${process.env.R2_SERVER}/${doc.filename}`,
+    adminThumbnail: ({ doc }) => `${process.env.MEDIA_URL}/${doc.filename}`,
   },
   admin: {
     useAsTitle: 'title',
