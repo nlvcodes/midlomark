@@ -1,5 +1,8 @@
 import { Post, Page } from '@/payload-types'
 import { Metadata } from 'next'
+import {getImageUrl} from "@/utilities/getImageUrl";
+
+const siteName = process.env.NEXT_PUBLIC_SITE_NAME || 'Site'
 
 export const meta = async (args: { doc: Page | Post }): Promise<Metadata> => {
 
@@ -8,20 +11,20 @@ export const meta = async (args: { doc: Page | Post }): Promise<Metadata> => {
 
   const ogImage = typeof doc?.meta?.image === 'object' &&
     doc.meta.image !== null &&
-    `${process.env.CLOUDFLARE_BUCKET}/${doc.meta.image.filename}`
+    getImageUrl(doc.meta.image)
 
   return {
-    title: meta?.title || 'MidloMark Boilerplate',
+    title: meta?.title || siteName,
     description: meta?.description || '',
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || ''),
     alternates: {
       canonical: meta?.canonical,
     },
     openGraph: {
-      title: meta?.title || 'MidloMark Boilerplate',
+      title: meta?.title || siteName,
       description: meta?.description || '',
       url: `${process.env.NEXT_PUBLIC_SITE_URL}/${doc?.slug && Array.isArray(doc?.slug) ? doc?.slug.join('/') : ''}`,
-      siteName: meta?.siteName || 'MidloMark',
+      siteName: meta?.siteName || siteName,
       images: ogImage
         ? [
           {
@@ -33,7 +36,7 @@ export const meta = async (args: { doc: Page | Post }): Promise<Metadata> => {
     },
     twitter: {
       card: 'summary_large_image',
-      title: meta?.title || 'MidloMark Boilerplate',
+      title: meta?.title || siteName,
       description: meta?.description || ``,
       images: ogImage
         ? [

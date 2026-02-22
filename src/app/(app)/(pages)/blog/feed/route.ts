@@ -4,6 +4,7 @@ import configPromise from '@payload-config'
 import RSS from 'rss'
 import {getServerSideURL} from "@/utilities/getURL";
 import {Category, User} from "@/payload-types";
+import {getImageUrl} from "@/utilities/getImageUrl";
 
 
 export const revalidate = 86400
@@ -45,10 +46,9 @@ const generateRssFeed = async () => {
       description: `The post feed for ${businessName}.`,
       feed_url: `${url}/blog/feed.xml`,
       site_url: `${url}`,
-      image_url: `${process.env.CLOUDFLARE_BUCKET}/${
-        typeof posts.docs[0].content?.image?.image !== 'string' &&
-        posts.docs[0].content?.image?.image?.filename
-      }`,
+      image_url: typeof posts.docs[0].content?.image?.image !== 'string'
+        ? getImageUrl(posts.docs[0].content?.image?.image)
+        : '',
       language: `en-us`,
     })
 
@@ -62,7 +62,7 @@ const generateRssFeed = async () => {
         author: content?.authors?.map((author: User) => author.name),
         categories: content?.category?.map((category: Category) => category.title),
         enclosure: content?.image?.image && typeof content.image.image !== 'string' && {
-          url: `${process.env.CLOUDFLARE_BUCKET}/${content.image.image.filename}`,
+          url: getImageUrl(content.image.image),
           size: content.image.image.filesize,
           type: content.image.image.mimeType,
         },

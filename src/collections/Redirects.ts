@@ -2,7 +2,7 @@ import { CollectionConfig } from 'payload'
 import { userPerms } from '@/utilities/permissions'
 import {revalidateRedirects} from "@/collections/hooks/revalidateRedirects";
 
-const companyDomain = ``
+const companyDomain = process.env.NEXT_PUBLIC_SITE_URL || 'your-domain.com'
 
 const Redirects: CollectionConfig = {
   slug: 'redirects',

@@ -1,16 +1,18 @@
 import {withPayload} from '@payloadcms/next/withPayload'
 
+const mediaUrl = process.env.MEDIA_URL || ''
+const mediaHostname = mediaUrl ? new URL(mediaUrl).hostname : ''
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        remotePatterns: [
+        remotePatterns: mediaHostname ? [
             {
                 protocol: 'https',
-                hostname: 'images.midlomark.com',
+                hostname: mediaHostname,
                 port: '',
             },
-        ]
+        ] : []
     },
 }
 

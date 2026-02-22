@@ -1,18 +1,14 @@
-import {getPayload} from 'payload'
-import configPromise from '@payload-config'
 import type {EntitySeo, Media, Post, User, VideoProps, GlobalSetting, Address} from "@/payload-types";
 import {lexicalToPlainText} from "@/utilities/lexicalToPlainText";
 import {getServerSideURL} from "@/utilities/getURL";
-import {getCachedGlobal} from "@/app/(app)/utils/getGlobals";
+import {getImageUrl} from "@/utilities/getImageUrl";
 
 
 export const addArticle = (post: Post) => ({
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: post.title,
-  image: `${process.env.CLOUDFLARE_BUCKET}/${
-    post.content?.image?.image && typeof post.content.image.image !== 'string' && post.content.image.image.filename
-  }`,
+  image: typeof post.content?.image?.image !== 'string' ? getImageUrl(post.content?.image?.image) : '',
   datePublished: post.date,
   dateModified: post.updatedAt,
   author: post.content?.authors?.map((author: User) => ({
@@ -62,14 +58,14 @@ export const addImage = (image: Media) => {
 
   const imageCredit = {
     '@type': image?.credit?.creatorType || 'Organization',
-    name: image?.credit?.creator || 'MidloMark',
-    sameAs: image?.credit?.creatorLink || 'https://midlomark.com'
+    name: image?.credit?.creator || (process.env.NEXT_PUBLIC_SITE_NAME || 'Site'),
+    sameAs: image?.credit?.creatorLink || (process.env.NEXT_PUBLIC_SITE_URL || '')
   }
 
   return {
     '@context': 'https://schema.org/',
     '@type': 'ImageObject',
-    contentUrl: `${process.env.CLOUDFLARE_BUCKET}/${image.filename}`,
+    contentUrl: getImageUrl(image),
     creator: imageCredit,
   }
 }
@@ -94,11 +90,11 @@ export const addVideo = async (props: VideoProps) => {
     '@type':
       'VideoObject',
     name:
-      `${videoName} | ${creatorName} | MidloMark`,
+      `${videoName} | ${creatorName} | ${process.env.NEXT_PUBLIC_SITE_NAME || 'Site'}`,
     description:
       lexicalToPlainText(description),
     thumbnailUrl:
-      `${process.env.CLOUDFLARE_BUCKET}/${image?.image && typeof image.image !== 'string' && image.image.filename}`,
+      typeof image?.image !== 'string' ? getImageUrl(image?.image) : '',
     uploadDate:
       uploadDate || ``,
     duration:
@@ -112,37 +108,39 @@ type Props = GlobalSetting
 
 export const addLogo = async (props: Props) => {
 
-  const {streetAddress, city, state, zip} = props.footerAddresses?.addresses?.[0] as Address
+  const firstAddress = props.footerAddresses?.addresses?.[0]
+  const address = typeof firstAddress === 'object' && firstAddress !== null ? firstAddress as Address : null
 
   const phone = props.phone?.phoneNumber
+  const contactEmail = process.env.DEFAULT_CONTACT_EMAIL
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     url: getServerSideURL(),
     logo: {
       '@type': 'ImageObject',
-      contentUrl: `${process.env.CLOUDFLARE_BUCKET}/${
-        props.logos?.landscapeLogo
-        && typeof props.logos.landscapeLogo !== 'string'
-        && props.logos?.landscapeLogo.filename
-      }`,
+      contentUrl: typeof props.logos?.landscapeLogo !== 'string' ? getImageUrl(props.logos?.landscapeLogo) : '',
     },
     sameAs: props.socialLinks?.map((link) => link.fullLink),
     name: props.businessName,
-    description: 'This is a boilerplate NextJS and Payload CMS project',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: streetAddress,
-      addressLocality: city,
-      addressRegion: state,
-      postalCode: zip,
-      addressCountry: 'US',
-    },
-    contactPoint: {
-      '@type': 'ContactPoint',
-      email: 'nick@midlowebdesign.com',
-      telephone: phone,
-    },
+    ...(address ? {
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: address.streetAddress,
+        addressLocality: address.city,
+        addressRegion: address.state,
+        postalCode: address.zip,
+        addressCountry: 'US',
+      },
+    } : {}),
+    ...((contactEmail || phone) ? {
+      contactPoint: {
+        '@type': 'ContactPoint',
+        ...(contactEmail ? { email: contactEmail } : {}),
+        ...(phone ? { telephone: phone } : {}),
+      },
+    } : {}),
   }
 }
 

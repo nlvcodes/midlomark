@@ -2,6 +2,7 @@ import React from 'react'
 import Image from 'next/image'
 import {Media} from "@/payload-types";
 import type {Payload} from "payload";
+import {getImageUrl} from "@/utilities/getImageUrl";
 
 export async function Logo({payload}: { payload: Payload }) {
   const globals = await payload.findGlobal({
@@ -13,8 +14,8 @@ export async function Logo({payload}: { payload: Payload }) {
 
   const lightModeIcon = globals.logos?.landscapeLogo as Media
   const darkModeIcon = globals.logos?.darkModeLandscape as Media
-  const iconUrl = `${process.env.CLOUDFLARE_BUCKET}/${lightModeIcon.filename}`
-  const darkIconUrl = `${process.env.CLOUDFLARE_BUCKET}/${darkModeIcon.filename}`
+  const iconUrl = getImageUrl(lightModeIcon)
+  const darkIconUrl = getImageUrl(darkModeIcon)
 
   return <>
     <Image

@@ -151,7 +151,7 @@ const Industries: CollectionConfig = {
             {
               name: 'siteName',
               type: 'text',
-              defaultValue: 'MidloMark'
+              defaultValue: process.env.NEXT_PUBLIC_SITE_NAME || 'Site'
             },
             {
               type: 'relationship',

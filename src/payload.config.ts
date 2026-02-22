@@ -32,7 +32,7 @@ import {beforeSyncWithSearch} from '@/search/beforeSync'
 import {blurDataUrlsPlugin} from "@oversightstudio/blur-data-urls";
 
 const generateTitle: GenerateTitle<Post | Page> = ({doc}) => {
-  return doc?.title ? `${doc.title} | Boilerplate` : 'Boilerplate'
+  return doc?.title ? `${doc.title} | ${siteName}` : siteName
 }
 
 const generateDescription: GenerateDescription<Post> = ({doc}) => {
@@ -49,12 +49,8 @@ const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
 
-const iconUrl = 'https://images.midlomark.com/Midlo%20Web%20Design%20_Icon%20Full.webp'
-const darkIconUrl = `https://images.midlomark.com/Midlo%20Web%20Design%20_Icon%20White.webp`
-const logoUrl = 'https://images.midlomark.com/LIVE%20TN.webp'
-
-
-// TODO create a README to remind me what I need to do each time I spin up the boiler plate
+const mediaUrl = process.env.MEDIA_URL || ''
+const siteName = process.env.NEXT_PUBLIC_SITE_NAME || 'Site'
 
 export default buildConfig({
   editor: lexicalEditor({
@@ -80,9 +76,6 @@ export default buildConfig({
     Industries
   ],
   plugins: [
-    // authjsPlugin({
-    //   authjsConfig: authConfig
-    // }),
     blurDataUrlsPlugin({
       enabled: true,
       collections: [Media],
@@ -104,7 +97,7 @@ export default buildConfig({
         payment: false,
         state: false,
       },
-      defaultToEmail: 'nick@midlowebdesign.com',
+      defaultToEmail: process.env.DEFAULT_CONTACT_EMAIL || '',
       formOverrides: {
         admin: {
           group: 'Forms'
@@ -159,10 +152,10 @@ export default buildConfig({
     url: process.env.MONGODB_URI || '',
   }),
   cors: [
-    `${process.env.PAYLOAD_PUBLIC_SERVER_URL}`,
+    `${process.env.NEXT_PUBLIC_SITE_URL}`,
   ],
   csrf: [
-    `${process.env.PAYLOAD_PUBLIC_SERVER_URL}`,
+    `${process.env.NEXT_PUBLIC_SITE_URL}`,
   ],
   admin: {
     components: {
@@ -181,40 +174,20 @@ export default buildConfig({
       collections: ['industries', 'posts', 'pages']
     },
     meta: {
-      titleSuffix: '- MidloMark',
-      description:
-        'This is the MidlMark CMS. Edit and add pages, blogs, and more to the website.',
-      icons: [
-        {
-          url: iconUrl,
-          sizes: '16x16 32x32 48x48 64x64',
-          type: 'image/webp',
-          rel: 'icon',
-        },
-        {
-          media: '(prefers-color-scheme: dark)',
-          url: darkIconUrl,
-          sizes: '16x16 32x32 48x48 64x64',
-          type: 'image/webp',
-          rel: 'icon',
-        },
-      ],
+      titleSuffix: `- ${siteName}`,
+      description: `${siteName} CMS. Edit and add pages, blogs, and more to the website.`,
       openGraph: {
-        description:
-          'This is the MidloMark CMS. Edit and add pages, blogs, and more to the website.',
-        siteName: 'MidloMark',
-        images: [
-          {
-            url: logoUrl,
-          },
-        ],
+        description: `${siteName} CMS. Edit and add pages, blogs, and more to the website.`,
+        siteName,
       },
     },
     user: Users.slug,
-    autoLogin: {
-      email: 'dev@payloadcms.com',
-      password: 'test',
-    },
+    ...(process.env.NODE_ENV !== 'production' ? {
+      autoLogin: {
+        email: 'dev@payloadcms.com',
+        password: 'test',
+      },
+    } : {}),
     routes: {
       logout: '/logout',
     },
@@ -223,27 +196,28 @@ export default buildConfig({
     disable: true,
   },
   email: resendAdapter({
-    defaultFromAddress: 'nick@midlowebdesign.com',
-    defaultFromName: 'Nick',
-    apiKey: process.env.RESEND_API_KEY!,
+    defaultFromAddress: process.env.DEFAULT_FROM_EMAIL || 'noreply@example.com',
+    defaultFromName: process.env.DEFAULT_FROM_NAME || siteName,
+    apiKey: process.env.RESEND_API_KEY || '',
   }),
   async onInit(payload) {
-    const existingUsers = await payload.find({
-      collection: 'users',
-      limit: 1,
-    })
-
-    if (existingUsers.docs.length === 0) {
-      await payload.create({
+    if (process.env.NODE_ENV !== 'production') {
+      const existingUsers = await payload.find({
         collection: 'users',
-        // @ts-ignore
-        data: {
-          email: 'dev@payloadcms.com',
-          password: 'test',
-          name: 'test',
-          role: 'admin',
-        },
+        limit: 1,
       })
+
+      if (existingUsers.docs.length === 0) {
+        await payload.create({
+          collection: 'users',
+          data: {
+            email: 'dev@payloadcms.com',
+            password: 'test',
+            name: 'Dev Admin',
+            role: 'admin',
+          },
+        })
+      }
     }
   },
   sharp,
