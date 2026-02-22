@@ -81,6 +81,36 @@ src/
 └── payload-types.ts        # Auto-generated TypeScript types
 ```
 
+## Media Storage (CDN)
+
+Media files are stored in an S3-compatible bucket (e.g., Cloudflare R2, AWS S3). The S3 plugin generates public media URLs using the `MEDIA_URL` environment variable, which should point to a CDN domain fronting your bucket.
+
+**How it works:**
+- The `@payloadcms/storage-s3` plugin's `generateFileURL` writes the full CDN URL to each media document's `url` field
+- `getImageUrl()` reads `media.url` first, falling back to `MEDIA_URL` + filename construction
+
+**Removing the CDN requirement:**
+
+If you don't need a CDN and want Payload to serve media from its own API instead:
+
+1. In `src/payload.config.ts`, simplify the s3Storage config by removing `generateFileURL`:
+   ```diff
+    s3Storage({
+      collections: {
+   -    ['media']:
+   -      {generateFileURL: ({filename}) => {
+   -        return `${mediaUrl}/${filename}`
+   -      }},
+   +    ['media']: true,
+      },
+      bucket: process.env.S3_BUCKET_NAME || '',
+      config: { ... },
+    }),
+   ```
+2. Remove the `MEDIA_URL` variable from your `.env` and `.env.example`
+3. Remove the `mediaUrl` const at the top of `payload.config.ts`
+4. Payload will serve media via its API at `/api/media/file/:filename`
+
 ## Deployment
 
 This project is Vercel-compatible. For production builds:
